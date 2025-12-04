@@ -1,6 +1,5 @@
 ﻿using AdventOfCode2015.Utils;
 using FluentAssertions;
-using System.Drawing;
 
 namespace AdventOfCode2015.Puzzle1;
 

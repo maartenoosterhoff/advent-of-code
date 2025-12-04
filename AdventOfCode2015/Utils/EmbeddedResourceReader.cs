@@ -1,6 +1,4 @@
-﻿using System.Reflection;
-
-namespace AdventOfCode2015.Utils;
+﻿namespace AdventOfCode2015.Utils;
 
 internal class EmbeddedResourceReader
 {
