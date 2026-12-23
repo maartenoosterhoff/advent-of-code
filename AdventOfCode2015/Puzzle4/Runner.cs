@@ -43,7 +43,8 @@ public class Runner
     {
         var source = $"{key}{number}";
         var hashInBytes = _md5.ComputeHash(Encoding.UTF8.GetBytes(source));
-        var hashInString = BitConverter.ToString(hashInBytes).Replace("-", ""); // Slightly faster
+        var hashInString = System.Convert.ToHexString(hashInBytes).Replace("-", ""); // Even faster
+        //var hashInString = BitConverter.ToString(hashInBytes).Replace("-", ""); // Slightly faster
         //var hashInString = string.Join("", hashInBytes.Select(x => x.ToString("x2")));
         if (hashInString.StartsWith(pattern))
         {
