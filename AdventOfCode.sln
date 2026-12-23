@@ -20,6 +20,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdventOfCode2024", "AdventO
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdventOfCode2022", "AdventOfCode2022\AdventOfCode2022.csproj", "{93975F70-DFEF-C14B-5EB0-30565868226D}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdventOfCode2021", "AdventOfCode2021\AdventOfCode2021.csproj", "{5C14295C-5987-4115-668E-B1B1EAFF91FF}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -50,6 +52,10 @@ Global
 		{93975F70-DFEF-C14B-5EB0-30565868226D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{93975F70-DFEF-C14B-5EB0-30565868226D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{93975F70-DFEF-C14B-5EB0-30565868226D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5C14295C-5987-4115-668E-B1B1EAFF91FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C14295C-5987-4115-668E-B1B1EAFF91FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C14295C-5987-4115-668E-B1B1EAFF91FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C14295C-5987-4115-668E-B1B1EAFF91FF}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
