@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.4.33122.133
+# Visual Studio Version 18
+VisualStudioVersion = 18.13.12514.329 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AdventOfCode2015", "AdventOfCode2015\AdventOfCode2015.csproj", "{334C16A2-D4C3-4155-962C-687B361D5D9E}"
 EndProject
@@ -9,6 +9,10 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution items", "Solution 
 	ProjectSection(SolutionItems) = preProject
 		.editorconfig = .editorconfig
 	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdventOfCode2026", "AdventOfCode2026\AdventOfCode2026.csproj", "{C8632D31-C737-08F7-D232-F38519566E56}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdventOfCode2025", "AdventOfCode2025\AdventOfCode2025.csproj", "{2E6EBADA-8E64-BC30-07A3-3BEEF61D9056}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -20,6 +24,14 @@ Global
 		{334C16A2-D4C3-4155-962C-687B361D5D9E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{334C16A2-D4C3-4155-962C-687B361D5D9E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{334C16A2-D4C3-4155-962C-687B361D5D9E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C8632D31-C737-08F7-D232-F38519566E56}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8632D31-C737-08F7-D232-F38519566E56}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C8632D31-C737-08F7-D232-F38519566E56}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C8632D31-C737-08F7-D232-F38519566E56}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2E6EBADA-8E64-BC30-07A3-3BEEF61D9056}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2E6EBADA-8E64-BC30-07A3-3BEEF61D9056}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2E6EBADA-8E64-BC30-07A3-3BEEF61D9056}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2E6EBADA-8E64-BC30-07A3-3BEEF61D9056}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
